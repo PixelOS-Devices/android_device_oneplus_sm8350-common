@@ -25,7 +25,6 @@
   {
     "repository": "PixelOS-AOSP/android_hardware_dolby",
     "target_path": "hardware/dolby",
-    "branch": "seventeen-hidl",
     "remote": "gitlab"
   }
 ]
